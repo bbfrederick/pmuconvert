@@ -6,7 +6,7 @@ pydicom, a simplified interface, and generating BIDS compatible output files.
 
 ```sh
 python -m pip install .
-pmuconvert example/physio-01.dcm sub-01/func/sub-01_task-rest_run-1
+pmuconvert example/physio-01.dcm sub-01/physio/sub-01_task-rest_run-1
 ```
 
 Use the same BIDS entities and directory as the associated imaging file. Omit
