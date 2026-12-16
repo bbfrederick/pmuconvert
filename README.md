@@ -1,6 +1,8 @@
 # pmuconvert
 
 Convert a Siemens Advanced Physio Logging DICOM to BIDS physiological recordings.
+This is a reimplementation of Siemens' physioExtractor.py using modern calls to 
+pydicom, a simplified interface, and generating BIDS compatible output files.
 
 ```sh
 python -m pip install .
