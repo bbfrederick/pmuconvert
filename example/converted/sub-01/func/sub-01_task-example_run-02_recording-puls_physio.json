@@ -1,0 +1,11 @@
+{
+  "SamplingFrequency": 200.0,
+  "StartTime": -14.6175,
+  "Columns": [
+    "cardiac"
+  ],
+  "Manufacturer": "Siemens",
+  "cardiac": {
+    "Description": "Siemens PMU pulse oximeter"
+  }
+}

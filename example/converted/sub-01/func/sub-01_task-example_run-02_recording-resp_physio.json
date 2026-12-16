@@ -1,0 +1,11 @@
+{
+  "SamplingFrequency": 50.0,
+  "StartTime": -14.6175,
+  "Columns": [
+    "respiratory"
+  ],
+  "Manufacturer": "Siemens",
+  "respiratory": {
+    "Description": "Siemens PMU respiratory sensor"
+  }
+}
